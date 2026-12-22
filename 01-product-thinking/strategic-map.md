@@ -1,11 +1,11 @@
 # Strategic Discovery Map (Module 1)
 
-> **Module 1 · Lab 1.** Repo file `01-product-thinking/strategic-map.md`, part of your submission.
-> Do the lab in the **Module 1 · Lab 1 Guide** (linked from the Module 1 deck), then click **Copy as Markdown** and paste over this file, or click **Download .md** and upload the file here. Commit it either way.
-> It's the discovery groundwork behind your `problem-hook.md`.
-
 ## Responses
-- **A feature from the map you could not defend as a priority for a 12-week roadmap:** _(not filled in)_
-- **A feature that looks "correct" but has zero strategic weight:** _(not filled in)_
-- **V3 compared with your Step 1 baseline: what changed, and was it your PM knowledge that forced it to be useful?:** _(not filled in)_
-- **Key takeaway: how does this show the PM thinks while the AI executes?:** _(not filled in)_
+
+- **Write one feature from the map that, if an engineer asked "why is this a priority for our 12-week roadmap?", you honestly could not give a strategic answer for.:** Undo for logged entries. Editing and deleting entries already covers mistakes, so undo adds engineering cost without moving retention, activation or revenue. If an engineer asked why it's on the 12-week roadmap, I'd have no answer beyond "it's nice to have."
+
+- **Write one feature that looks "correct" for the app but has zero strategic weight, you have no idea if it helps the company make money or whether a single user actually asked for it.:** Custom Containers. It looks right for a water-tracking app, but no user requests or support tickets ask for it, and nothing links it to revenue or retention. The AI suggested it because it fits the category, not because the market asked for it.
+
+- **Compare V3 to your Step 1 baseline. What changed, and is the output objectively better, did the AI get smarter, or did your added PM knowledge (JTBD, effort/impact, retention) force it to be useful?:** V3 is clearly better. V1 was a list of generic features. V3 starts from the real problem: busy adults forget to drink because nothing prompts them, and they stop using trackers because logging every sip is tedious. Each recommended feature answers one of those two problems. One-tap logging from a widget or watch removes the tedium, and reminders that back off when ignored prompt people without training them to mute the app. V3 also ranks features by effort and impact, so it recommends a v1 instead of just listing ideas. It names when churn happens (week two) and how to counter it. The AI didn't get smarter. The model was the same, and the inputs changed. Adding JTBD, effort/impact scoring and a retention focus constrained the AI, so the output followed from my framing.
+
+- **Key takeaway: how does this prove the PM's role is to think while the AI's role is to execute?:** The PM thinks at both ends. Before the prompt, the PM decides which user problems and business goals matter, and that framing is what made V3 useful. After the output, the PM judges what deserves a place on the roadmap, as I did when I cut Undo and Custom Containers. The AI generates options quickly and at scale, but it can't tell which ones matter. That judgment is the PM's job.
