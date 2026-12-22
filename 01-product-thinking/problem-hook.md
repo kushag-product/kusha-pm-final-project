@@ -1,21 +1,13 @@
 # Problem Hook & Value Proposition (Module 1)
 
-> **Module 1 · ★ Deliverable 1.** Repo file `01-product-thinking/problem-hook.md`, part of your submission.
-> Do the lab in the **Module 1 · Lab 2 Guide** (linked from the Module 1 deck), then click **Copy as Markdown** and paste over this file, or click **Download .md** and upload the file here. Commit it either way.
-> It becomes the **Problem, Value & Hypothesis** slide of your Module 6 final deck. (Your Module 1 · Lab 1 discovery map lands in `strategic-map.md`.)
-> If we do nothing for 12 months, the company will…
-> The user is currently forced to…
-> We must solve [business risk] by addressing [user pain]…
-> For **[who]**, we will **[value]** because **[urgent why]**.
-
 ## Responses
-- **Chosen path (StreamLine, RouteLogic or your own):** _(not filled in)_
-- **Strategic crisis: if the company does nothing for 12 months, what happens to its market position?:** _(not filled in)_
-- **Moment of misery: what is the user doing outside the product because it is not serving them?:** _(not filled in)_
-- **Problem hook: the business risk and user pain in one urgent sentence:** _(not filled in)_
-- **Value proposition: the new value of your initiative, and why it is urgent to launch now:** _(not filled in)_
+- **Chosen path, which scenario are you committing to? (StreamLine or RouteLogic, or your own):** RouteLogic Velocity
+- **Strategic crisis, based on the brief, if the company does nothing for 12 months, what happens to its market position?:** RouteLogic goes from being the default enterprise standard to being the legacy incumbent that customers are planning to leave. It probably doesn't collapse within a year, because its integrations make it hard to switch away from. But a full annual renewal cycle passes in that time, and that is when the complexity problem shows up as lost revenue.
+- **Moment of misery, what is the user likely doing outside the product (Google, spreadsheets, a competitor) because your tool isn’t serving them?:** The most likely breaking point is a disruption that has to be fixed in minutes: a driver calls in sick, a truck breaks down, a high-priority order comes in late, or a dock is backed up. The coordinator has a phone in one hand and a waiting driver on the line. RouteLogic was built for careful planning, which takes many screens, required fields and re-optimization runs. At that moment it is too slow, so they leave it. They re-plan the route on a spreadsheet, check it in Google Maps and send it to the driver over WhatsApp, and RouteLogic never learns that the plan changed.
+- **Problem hook, summarize the business risk and user pain into one urgent sentence.:** When a shift goes sideways, RouteLogic's coordinators drop the product for spreadsheets, WhatsApp and Google Maps, and every workaround weakens the case for renewal, giving leaner rivals the opening to take enterprise accounts within the next renewal cycle.
+- **Value proposition, based on the proposed initiative (Spotlight or Velocity), what is the new value and why is it urgent to launch now?:** Velocity gives coordinators enterprise-grade routing at spreadsheet speed, so the moment that used to drive them out of RouteLogic becomes the moment it proves its worth. If Velocity doesn't ship before the next renewal cycle, enterprise buyers will judge RouteLogic on how slow it feels today, while leaner rivals are already sitting in their accounts.
 
 ## Cold-read your own hook
-- **Is the business risk high enough to justify a new initiative?:** _(not filled in)_
-- **Is the moment of misery a systemic problem or an edge case?:** _(not filled in)_
-- **Does the value proposition remove the obstacle you identified?:** _(not filled in)_
+- **Is the business risk high enough to justify a new initiative, a high-stakes threat, or a minor inconvenience?:** High-stakes. The risk is lost enterprise renewals, which is where RouteLogic's revenue comes from, and it lands within one renewal cycle. Integrations slow customers down but don't stop them leaving; they only buy time, and that time is shorter than the 12 months in the brief.
+- **Is the moment of misery a systemic problem or just an edge case?:** Systemic. Sick calls, breakdowns, late orders and backed-up docks happen every shift in logistics, so every coordinator hits this moment regularly. Each workaround also leaves RouteLogic's data out of date, so the damage builds up rather than staying in one shift. This still needs to be confirmed with usage data or coordinator interviews in Module 2.
+- **Does the value proposition actually remove the obstacle you identified, or is it a generic feature?:** Yes, if "spreadsheet speed" is defined concretely. The obstacle is the number of screens, required fields and re-optimization runs needed to change a live route. Velocity removes it only if a coordinator can reassign a stop or swap a driver in about the time a spreadsheet edit takes, without leaving RouteLogic. Without that target, it risks becoming a generic "make it faster" promise.
