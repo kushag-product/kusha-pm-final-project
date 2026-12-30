@@ -1,19 +1,20 @@
 # Competitive Analysis & Journey Map (Module 2)
 
 ## Responses
-- **Role: who are you solving for?:** A frontline delivery driver who repeats the same few actions up to 30 times a shift, often one-handed and outdoors.
-- **Goal: what is this user ultimately trying to achieve?:** Finish each stop and move to the next without the app slowing him down or losing his work.
-- **Friction: the main barrier (moment of misery) stopping them:** He's standing at a doorstep in the rain with a package in one hand, and marking the stop delivered takes three taps across three screens. So he texts his dispatcher instead. Behind that is a deeper fear: on a long route the app might crash and wipe his remaining stops (BUG-2031).
-- **External tools the user is forced to use:** The driver relies mainly on **text messages** to mark stops done, because the in-app flow takes three taps across three screens (UXR-01). He uses **phone calls** to get his remaining stops back after a crash wipes them (UXR-03), and **phone screenshots** of the route because offline mode shows a blank route (UXR-06). Dispatch adds a **WhatsApp group** as "the real system" (UXR-02).
-- **The process: the 3 to 5 manual steps they take:**
-  1. **Prepare backups before the shift:** carry a paper manifest and screenshot the route in case the app crashes or loses signal (UXR-03, UXR-06).
-  2. **Retake the proof-of-delivery photo** up to three times, because the app never confirms the upload (UXR-07).
-  3. **Text the dispatcher that the stop is done** instead of tapping through three screens to mark it delivered (UXR-01).
-  4. **Find the next stop on paper or a screenshot**, since the app may be out of date or blank (inferred from the research, not described directly).
-  5. **If the app crashes, call dispatch** and write down the remaining stops as they're read out (UXR-03).
-- **Core frustration: where the process feels most "broken":** The process feels most broken at the doorstep. The driver is standing in the rain with a package in one hand, and the app wants three taps across three screens to mark one stop delivered. He gives up and texts dispatch instead, which means the app that's supposed to record his work has become something he works around (UXR-01). Underneath that moment is a constant fear that, on a long route, the app will crash and wipe the rest of the day (UXR-03).
-- **The evidence: a quote or behavior from the research:** Five of the seven drivers in the focus group carry a paper manifest *"just in case the app dies"* (UXR-03). Marking a stop delivered is the top frontline complaint, and drivers text the dispatcher instead of using the app (UXR-01, BUG-2055). All seven drivers said speeding up these core actions matters more than any new feature (UXR-12).
-- **Your journey map: a shareable link or the map file you committed:** See the Future State Journey below.
+- **Role, who are you solving for? (the specific user segment or profile):** A frontline delivery driver who repeats the same few actions up to 30 times a shift, often one-handed and outdoors.
+- **Goal, what is this user ultimately trying to achieve?:** Finish each stop and move to the next without the app slowing him down or losing his work.
+- **Friction, the main barrier (moment of misery) stopping them from succeeding:** He's standing at a doorstep in the rain with a package in one hand, and marking the stop delivered takes three taps across three screens. So he texts his dispatcher instead. Behind that is a deeper fear: on a long route the app might crash and wipe his remaining stops (BUG-2031)
+- **External tools, the outside platforms or tools the user is forced to use:** The Doorstep Driver relies mainly on text messages to mark stops done, because the in-app flow takes three taps across three screens (UXR-01). They use phone calls to get their remaining stops back after a crash wipes them (UXR-03), and phone screenshots of the route because offline mode shows a blank route (UXR-06). Dispatch adds a WhatsApp group as "the real system" (UXR-02). Drivers don't use spreadsheets or Google Maps anywhere in the research.
+- **The process, the 3 to 5 manual steps the user takes to get the job done:** Prepare backups before the shift: carry a paper manifest and screenshot the route in case the app crashes or loses signal (UXR-03, UXR-06).
+Retake the proof-of-delivery photo up to three times, because the app never confirms the upload (UXR-07).
+Text the dispatcher that the stop is done instead of tapping through three screens to mark it delivered (UXR-01).
+Find the next stop on paper or a screenshot, since the app may be out of date or blank. This step is inferred from the research, not described directly.
+If the app crashes, call dispatch and write down the remaining stops as they're read out (UXR-03).
+- **Core frustration, the exact moment the process feels most “broken”:** The process feels most broken at the doorstep. The driver is standing in the rain with a package in one hand, and the app wants three taps across three screens to mark one stop delivered. They give up and text dispatch instead, which means the app that's supposed to record their work has become something they work around (UXR-01). Underneath that moment is a constant fear that, on a long route, the app will crash and wipe the rest of the day (UXR-03).
+- **The evidence, a specific quote or behavior from the research that proves this:** Quote: five of the seven drivers in the focus group carry a paper manifest "just in case the app dies" (UXR-03).
+
+Behavior: marking a stop delivered is the top frontline complaint, and drivers text the dispatcher instead of using the app (UXR-01, BUG-2055). All seven drivers said speeding up these core actions matters more than any new feature (UXR-12).
+- **Your journey map, a shareable link, or the map file you committed (e.g. journey-map.html):** I saved the journey to 02-discovery/competitive-and-journey.md and pushed it to claude/youthful-turing-yiig2d.
 
 ---
 
